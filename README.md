@@ -2,13 +2,13 @@
 
 ![ezgif com-animated-gif-maker](https://github.com/user-attachments/assets/0291b249-78d3-44bb-9f40-97596bcbb600)
 
+💻 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
 
-- 💻 Backend
-- 📚 Cursando Analise e desenvolvimento de sistemas
-- 👨‍💻 Estudando e me aprofundando em Java!
-  
- Estudante de Analise e Desenvolvimento de Sistemas. Atualmente estudo para me tornar Desenvolvedor Back-End. Estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia. Curto muito aprender e aplicar esses conhecimentos para criar soluções inovadoras.
+☕ Focado em desenvolvimento Back-End com Java.
 
+📚 Estudando Java, Programação Orientada a Objetos, SQL e Spring Boot.
+
+🚀 Desenvolvendo projetos práticos para aprimorar minhas habilidades e construir minha carreira como desenvolvedor Back-End.
 
 <p align="left">
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
